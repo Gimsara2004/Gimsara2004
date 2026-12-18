@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1a1a2e,100:16213e&height=220&section=header&text=Gimsara%20Pieris&fontSize=54&fontColor=58a6ff&stroke=58a6ff&strokeWidth=1&animation=twinkling&fontAlignY=40&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Problem%20Solver&descAlignY=62&descSize=18&descColor=8b949e" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=220&section=header&text=Gimsara%20Pieris&fontSize=54&fontColor=58a6ff&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Problem%20Solver&descAlignY=62&descSize=18&descColor=8b949e" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineering+Undergraduate+🎓;Full-Stack+Web+Developer+🌐;Building+SafeZone+🛡️;PHP+%7C+Python+%7C+Java+%7C+JavaScript;Code.+Learn.+Build.+Repeat.+🚀)](https://git.io/typing-svg)
 
